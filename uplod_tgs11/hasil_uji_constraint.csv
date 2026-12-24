@@ -1,0 +1,6 @@
+Kasus Uji,Status,Pesan Error SQLite
+1. Kode wilayah bukan provinsi NTT (CHECK ck_kode_ntt),DITOLAK (BENAR),CHECK constraint failed: ck_kode_ntt
+2. Nama kabupaten/kota duplikat (UNIQUE uq_nama_kabupaten),DITOLAK (BENAR),UNIQUE constraint failed: wilayah_ntt.nama_kabupaten
+3. ID Wilayah tidak terdaftar di tabel induk (FOREIGN KEY),DITOLAK (BENAR),FOREIGN KEY constraint failed
+4. Kategori tidak valid & Latitude > 90 (CHECK),DITOLAK (BENAR),CHECK constraint failed: ck_destinasi_kategori
+5. Suhu maksimal < suhu minimal (CHECK ck_cuaca_suhu),DITOLAK (BENAR),CHECK constraint failed: ck_cuaca_suhu
